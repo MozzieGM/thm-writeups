@@ -46,7 +46,7 @@ eddfc5a85b0b8f0a7cf7ad3d8374de67a78e0d002e180923831f7b0a04c484eb
 
 ```
 curl -sk https://<vm>.reverse-proxy.../
-<html><body><p style='text-align:center'>Congrats! Have a flag: THM{████████████}</p></body></html>
+<html><body><p style='text-align:center'>Congrats! Have a flag: THM{WEBS…}</p></body></html>
 ```
 
 ## Answers (redacted)
@@ -59,7 +59,7 @@ curl -sk https://<vm>.reverse-proxy.../
 | 4 | run detached | `████` | `docker run -d` |
 | 5 | publish port 80 | `████` | `docker run -p 80:80` |
 | 6 | Dockerfile instructions | `████` | build files in the task |
-| 7 | container already running / flag | `████` | `docker ps` + proxy 200 |
+| 7 | container already running / flag | `THM{WEBS…}` | `docker ps` + proxy 200 |
 
 ## Lessons
 

